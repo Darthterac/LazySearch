@@ -1,0 +1,5 @@
+## Interface: 120007, 120010
+## Title: LazySearch
+## Notes: releasing a function in my guild chat addon as a standalone.
+
+LazySearch.lua
